@@ -1,0 +1,2 @@
+rootProject.name = "RecognizeForLicensePlate"
+include ':app'
